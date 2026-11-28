@@ -1,0 +1,593 @@
+body{
+margin:0;
+padding:0;
+background-color:#fff8fa;
+font-family:Arial;
+}
+
+header{
+background-color:white;
+text-align:center;
+padding:20px;
+}
+
+header h1{
+font-size:55px;
+letter-spacing:10px;
+background-image:url(images.1.jpg);
+background-size:cover;
+color:transparent;
+}
+
+nav{
+background-color:#f9dce5;
+border:2px solid #e9b8c8;
+padding:15px;
+width:65%;
+margin:auto;
+}
+ nav a{
+color:#8d5368;
+text-decoration:none;
+padding:12px 20px;
+font-size:14px;
+ }
+
+ nav a:hover{
+background-color:white;
+color:#c77d98;
+ }
+
+ .banner{
+height:450px;
+background-image:url(bach.jpg);
+background-size:cover;
+text-align:center;
+box-sizing:border-box;
+ }
+
+ .banner-text{
+color:white;
+ }
+
+ .banner-text p{
+font-size:18px;
+letter-spacing:4px;
+ }
+
+ .banner-text h2{
+font-size:55px;
+letter-spacing:6px;
+ }
+
+ .banner-text a{
+color:white;
+text-decoration:none;
+background-color:#d88ca5;
+padding:15px 30px;
+display:inline-block;
+margin-top:15px;
+ }
+
+ .about{
+text-align:center;
+padding:50px 15%;
+ }
+
+ .about h2{
+color:#b96f8a;
+font-size:30px;
+ }
+
+ .about p{
+color:#777;
+line-height:2;
+ }
+
+ .products{
+text-align:center;
+padding:40px 30px;
+background-color:#fff0f4;
+ }
+
+ .products h2{
+color:#b96f8a;
+font-size:30px;
+ }
+
+ .subtitle{
+color:#888;
+ }
+
+ .product-list{
+display:flex;
+justify-content:center;
+gap:20px;
+ }
+
+ .product{
+width:23%;
+background-color:white;
+padding-bottom:15px;
+ }
+
+ .product img{
+width:100%;
+height:230px;
+ }
+
+.product h3{
+color:#a45e78;
+}
+
+.product p{
+color:#888;
+font-size:14px;
+}
+
+.product h4{
+color:#c77d98;
+}
+
+.contact{
+text-align:center;
+padding:50px;
+}
+
+.contact h2{
+color:#b96f8a;
+font-size:28px;
+}
+
+.contact p{
+color:#888;
+}
+
+form{
+background-color:#fbe5ec;
+width:50%;
+margin:auto;
+padding:25px;
+border:2px solid #e9b8c8;
+}
+
+form input,form select,form textarea{
+width:90%;
+padding:13px;
+margin:10px;
+border:1px solid #e5b4c5;
+font-size:14px;
+}
+
+form input{
+background-color:#c77d98;
+color:white;
+width:40%;
+}
+
+footer{
+background-color:#dba1b4;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+.main-product{
+display:flex;
+flex-direction:row;
+justify-content:center;
+align-items:center;
+gap:30px;
+padding:40px;
+direction:ltr;
+}
+
+
+.main-info{
+width:40%;
+background-color:#f9dce5;
+padding:30px;
+text-align:center;
+direction:rtl;
+box-sizing:border-box;
+}
+
+.main-ifo h2{
+color:#a45e78;
+font-size:27px;
+}
+
+.main-ifo p{
+color:#765b65;
+line-height:2.2;
+font-size:16px;
+}
+
+.main-ifo h3{
+color:#b96f8a;
+}
+
+.main-images{
+width:40%;
+}
+
+.main-image img{
+width:100%;
+height:350px;
+object-fit:contain;
+}
+
+.small-products{
+text-align:center;
+background-color:#fff0f4;
+padding:40px;
+}
+
+.small-products h2{
+color:#b96f8a;
+font-size:28px;
+text-align:center;
+}
+
+.small-products p{
+color:#888;
+text-align:center;
+}
+
+.small-list{
+display:flex;
+justify-content:center;
+gap:20px;
+}
+
+.small-item{
+width:22%;
+background-color:white;
+padding-bottom:15px;
+text-align:center;
+}
+
+.small-item img{
+width:100%;
+height:190px;
+object-fit:cover;
+}
+
+.information{
+padding:50px 10%;
+}
+
+.info-row{
+display:flex;
+flex-direction:row;
+align-items:center;
+gap:25px;
+margin-bottom:25px;
+}
+
+.info-title{
+width:30%;
+background-color:#f4cbd8;
+padding:20px;
+text-align:center;
+color:#98546d;
+}
+
+.info-text{
+width:70%;
+background-color:#fff0f4;
+padding:20px;
+direction:rtl;
+text-align:right;
+color:#765b65;
+line-height:2;
+}
+
+.product-main-box{
+display:flex;
+flex-direction:row;
+align-items:center;
+justify-content:center;
+gap:30px;
+padding:50px;
+direction:ltr;
+text-align:center;
+}
+
+.product-main-image{
+width:40%;
+}
+
+.product-main-image img{
+width:100%;
+height:350px;
+object-fit:cover;
+text-align:center;
+}
+
+.product-main-info{
+width:40%;
+background-color:#f9dce5;
+padding:30px;
+box-sizing:border-box;
+direction:rtl;
+text-align:center;
+}
+
+.product-main-info h2{
+color:#a45e78;
+font-size:27px;
+}
+
+.product-main-info p{
+color:#765b65;
+line-height:2.2;
+font-size:16px;
+}
+
+.product-main-info h3{
+color:#b96f8a;
+}
+
+
+.about-shop{
+text-align:center;
+padding:45px 15%;
+}
+
+.about-shop h2{
+color:#b96f8a;
+font-size:30px;
+}
+
+.about-shop p{
+color:#765b65;
+line-height:2.2;
+font-size:16px;
+}
+
+.store-section{
+display:flex;
+flex-direction:row;
+justify-content:center;
+align-items:center;
+gap:30px;
+padding:40px;
+}
+
+.store-image{
+width:45%;
+}
+
+.store-image img{
+width:100%;
+height:320px;
+object-fit:cover;
+}
+
+.store-text{
+width:45%;
+background-color:#f9dce5;
+padding:25px;
+box-sizing:border-box;
+text-align:right;
+direction:rtl;
+}
+
+.store-text h2{
+color:#a45e78;
+}
+
+.store-text p{
+color:#765b65;
+line-height:2.2;
+}
+
+.store-text h3{
+color:#b96f8a;
+}
+
+.order-section{
+text-align:center;
+background-color:#fff0f4;
+padding:45px 25px;
+}
+
+.order-section h2{
+color:#b96f8a;
+font-size:28px;
+}
+
+.order-section p{
+color:#888;
+}
+
+.order-list{
+display:flex;
+justify-content:center;
+gap:20px;
+}
+
+.order-box{
+width:28%;
+background-color:white;
+padding:20px;
+border:1px solid #edc3d1;
+}
+
+.order-box h3{
+color:#c77d98;
+font-size:30px;
+}
+
+.order-box h4{
+color:#a45e78;
+}
+
+.order-box p{
+color:#765b65;
+line-height:2;
+}
+
+.contact-us{
+text-align:center;
+padding:45px;
+}
+
+.contact-us h2{
+color:#b96f8a;
+font-size:28px;
+}
+
+.contact-box{
+width:60%;
+background-color:#d88ca5;
+border:2px solid #e9b8c8;
+padding:25px;
+margin:auto;
+}
+
+.contact-box h3{
+color:#a45e78;
+}
+
+.contact-box p{
+color:#765b65;
+line-height:2;
+}
+
+
+.contact-welcome{
+text-align:center;
+padding:40px 15%;
+}
+
+
+.contact-welcome h2{
+color:#b96f8a;
+font-size:30px;
+}
+
+.contact-welcome p{
+color:#765b65;
+line-height:2.2;
+}
+
+.contact-details{
+display:flex;
+justify-content:center;
+gap:20px;
+padding:20px;
+}
+
+.detail-box{
+width:28%;
+background-color:#f9dce5;
+text-align:center;
+padding:20px;
+border:1px solid #e9b8c8;
+}
+
+.detail-box h2{
+color:#a45e78;
+font-size: 20px;
+}
+
+.detail-box p{
+color:#765b65;
+}
+
+.detail-box h3{
+color:#b96f8a;
+font-size:16px;
+}
+
+.message-section{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:35px;
+padding:50px;
+background-color:#fff0f4;
+}
+
+.message-text{
+width:35%;
+text-align:center;
+}
+
+.message-text h2{
+color:#b96f8a;
+font-size:28px;
+}
+
+.message-text p{
+color:#765b65;
+line-height:2;
+}
+
+.message-text h3{
+color:#a45e78;
+}
+
+.message-form{
+width:45%;
+background-color:white;
+padding:25px;
+border:2px solid #f0c5d3;
+text-align:center;
+box-sizing:border-box;
+}
+
+.message-form h2{
+color:#b96f8a;
+font-size:22px;
+}
+
+.rose-contact-form{
+width:100%;
+margin:auto;
+padding:0;
+background-color:white;
+border:none;
+box-sizing:border-box;
+}
+
+.rose-contact-form input,
+.rose-contact-form textarea{
+width:90%;
+padding:13px;
+margin:10px;
+border:1px solid #e9b8c8;
+box-sizing:border-box;
+font-family:ARIAL;
+}
+
+.rose-contact-form textarea{
+height:120px;
+}
+
+.rose-contact-form input{
+background-color:#c77d98;
+color:white;
+width:50%;
+}
+
+.working-hours{
+text-align:center;
+padding:45px;
+}
+
+.working-hours h2{
+color:#b96f8a;
+font-size:28px;
+}
+
+.working-hours h3{
+color:#a45e78;
+}
+
+.working-hours p{
+color:#765b65;
+line-height:2;
+}

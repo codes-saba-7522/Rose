@@ -1,0 +1,108 @@
+.main-product{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:40px;
+padding:60px;
+}
+
+.main-info{
+width:40%;
+background-color:#f9dce5;
+padding:30px;
+text-align:right;
+direction:rtl;
+}
+
+.main-ifo h2{
+color:#a45e78;
+font-size:27px;
+}
+
+.main-ifo p{
+color:#765b65;
+line-height:2.2;
+font-size:16px;
+}
+
+.main-ifo h3{
+color:#b96f8a;
+}
+
+.main-images{
+width:35%;
+}
+
+.main-image img{
+width:100%;
+height:350px;
+}
+
+.small-products{
+text-align:center;
+background-color:#fff0f4;
+padding:40px;
+}
+
+.small-products h2{
+color:#b96f8a;
+font-size:28px;
+}
+
+.small-products p{
+color:#888;
+}
+
+.small-list{
+display:flex;
+justify-content:center;
+gap:20px;
+}
+
+.small-item{
+width:22%;
+background-color:white;
+padding-bottom:15px;
+}
+
+.small-item img{
+width:100%;
+height:190px;
+}
+
+.small-item h3{
+color:#a45e78;
+}
+
+.small-item p{
+color:#888;
+}
+
+.information{
+padding:50px 10%;
+}
+
+.info-row{
+display:flex;
+align-items:center;
+gap:25px;
+margin-bottom:25px;
+}
+
+.info-title{
+width:30%;
+background-color:#f4cbd8;
+padding:20px;
+text-align:center;
+color:#98546d;
+}
+
+.info-text{
+width:70%;
+background-color:#fff0f4;
+padding:20px;
+direction:rtl;
+text-align:right;
+color:#765b65;
+line-height:2;
+}
